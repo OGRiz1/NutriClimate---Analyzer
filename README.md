@@ -19,7 +19,6 @@ estimated greenhouse gas (GHG) emissions and diet guidance.
 
 ## Concepts used
 Variables, lists, loops, conditionals, functions, searching and sorting.
-No machine learning.
 
 ## Data
 - Nutrition: extracted from U2.csv in
